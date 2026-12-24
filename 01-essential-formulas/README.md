@@ -17,7 +17,7 @@ In these lessons I learned how to enter data and use the basic formulas that mos
 
 ## Screenshots
 
-**Student marks with total, max, min, percentage and pass/fail** (source: my practice workbook, `Book1.xlsx`)
+**Student marks with total, max, min, percentage and pass/fail** (source: my practice workbook, `student-marks-and-discounts.xlsx`)
 
 ![Student marks sheet](images/book1-student-marks-mine.png)
 
