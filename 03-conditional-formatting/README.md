@@ -15,7 +15,7 @@ without reading every number.
 
 ## Screenshots
 
-**Highlighting percentages above and below a limit** (source: my practice workbook, `Book1.xlsx`)
+**Highlighting percentages above and below a limit** (source: my practice workbook, `student-marks-and-discounts.xlsx`)
 
 ![Percentage highlight](images/book1-percentage-highlight-mine.png)
 
