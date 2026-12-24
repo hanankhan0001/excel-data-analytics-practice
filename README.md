@@ -80,4 +80,4 @@ Office 365 functions (TEXTJOIN, MAXIFS, FILTER, SORT, UNIQUE, XLOOKUP) | Using A
   [edu.skillcourse.in/free-video/8](https://edu.skillcourse.in/free-video/8). I did not re-upload them.
 - **How this was made:** I practiced in the course workbooks myself. I used an AI assistant (Claude) to help
   inspect my workbooks, capture screenshots and draft this documentation, which I then reviewed.
-- Related repositories (Python, SQL, Power BI) will be linked here as they are published.
+- Related repositories: [Python](https://github.com/hanankhan0001/python-data-analytics-learning-journey), [SQL](https://github.com/hanankhan0001/sql-data-analytics-practice) and [Power BI](https://github.com/hanankhan0001/powerbi-sales-dashboard).
