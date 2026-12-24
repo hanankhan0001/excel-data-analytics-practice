@@ -1,6 +1,6 @@
 # My Own Workbook
 
-`Book1.xlsx` is the one Excel file in this repository, because it is the one I created myself while practicing.
+`student-marks-and-discounts.xlsx` is the one Excel file in this repository, because it is the one I created myself while practicing.
 I am not publishing the course datasets or the instructor's practice files.
 
 ## What is inside
